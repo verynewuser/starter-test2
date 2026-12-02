@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CardControl.Api/CardControl.Api.csproj" />
+    <Project Path="src/CardControl.Core/CardControl.Core.csproj" />
+    <Project Path="src/CardControl.Infrastructure/CardControl.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CardControl.Api.IntegrationTests/CardControl.Api.IntegrationTests.csproj" />
+    <Project Path="tests/CardControl.Core.UnitTests/CardControl.Core.UnitTests.csproj" />
+    <Project Path="tests/CardControl.Infrastructure.Tests/CardControl.Infrastructure.Tests.csproj" />
+  </Folder>
+</Solution>
