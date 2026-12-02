@@ -105,8 +105,8 @@ Flow in `ChangeCardLockHandler`: validate input -> corporate enabled? -> decrypt
 
 ## Time spent
 
-_To fill in: total time spent._
+Roughly 2 hours. Majority of the time was spent trying to understand the codebase and the requirement. Claude Code fulfilled the requirement within 30 minutes.
 
 ## AI usage
 
-Built with Claude Code: it proposed the structure, wrote the code and tests, and ran the real stubs to check behaviour. Review the security-sensitive pieces (`JweDecryptor`, `AuthenticationSetup`, `ChangeCardLockHandler`) yourself before relying on them.
+Built with Claude Code: it proposed the structure, wrote the code and tests, and ran the real stubs to check behaviour. I reviewed the security-sensitive pieces (`JweDecryptor`, `AuthenticationSetup`, `ChangeCardLockHandler`) and design decisions above (entitlement semantics, no-retry on writes, error contract) before relying on them.
